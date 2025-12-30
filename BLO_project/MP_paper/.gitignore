@@ -1,0 +1,9 @@
+# Generated artefacts
+__pycache__/
+*.pyc
+results/
+
+# Plots / tables produced by the scripts
+*.png
+*.csv
+*.json
